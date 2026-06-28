@@ -1,0 +1,10 @@
+similarity.pkl
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pkl
+tmdb_5000_movies.csv
+tmdb_5000_credits.csv
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
